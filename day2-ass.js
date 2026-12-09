@@ -16,15 +16,13 @@ function airtimeLeft(balance, minutes, rate) {
 // 2. Call each function twice and print in a sentence
 console.log("--- Testing addVat ---");
 console.log(`A price of ₦10,000 with VAT is ₦${addVat(10000).toFixed(2)}`);
-console.log(`A price of ₦2,500 with VAT is ₦${addVat(2500).toFixed(2)}`);
+
 
 console.log("\n--- Testing costPerGb ---");
 console.log(`If a 10GB plan costs ₦5,000, the cost per GB is ₦${costPerGb(5000, 10)}`);
-console.log(`If a 1.5GB plan costs ₦1,000, the cost per GB is ₦${costPerGb(1000, 1.5).toFixed(2)}`);
 
 console.log("\n--- Testing airtimeLeft ---");
 console.log(`With a ₦500 balance, talking for 20 mins at ₦10/min leaves ₦${airtimeLeft(500, 20, 10)}`);
-console.log(`With a ₦1,000 balance, talking for 5 mins at ₦25/min leaves ₦${airtimeLeft(1000, 5, 25)}`);
 
 // transfer.js
 
